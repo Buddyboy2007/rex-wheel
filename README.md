@@ -2,7 +2,8 @@
 
 Picks the next match of the Super Smash REX server tournament, with a menu-style animation:
 the cursor runs through the rounds, rolls down the match list, and then both players' hands
-pick their fighters on a character-select screen.
+pick their fighters on a character-select screen. The reveal card shows each fighter's tier and
+place on the REX tier list, who the winner meets next, and how the two players are doing in the bracket.
 
 **Open it:** https://buddyboy2007.github.io/rex-wheel/ and click anywhere.
 

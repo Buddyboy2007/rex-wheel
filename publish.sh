@@ -18,8 +18,12 @@ try: ranks = {k: v.get('rank') for k, v in json.load(open(T + '/tiles/index.json
 except Exception: ranks = {}
 keep = ('id', 'name', 'short', 'fighter', 'fshort', 'img')
 players = [{k: p[k] for k in keep} for p in P]
-ranks = {f: ranks[f] for f in sorted({p['fighter'] for p in P}) if ranks.get(f) is not None}
-d = {'players': players, 'results': res, 'played': played, 'ranks': ranks}
+try: tiers = {k: v.get('tier') for k, v in json.load(open(T + '/tiles/index.json')).items()}
+except Exception: tiers = {}
+fs = sorted({p['fighter'] for p in P})
+ranks = {f: ranks[f] for f in fs if isinstance(ranks.get(f), (int, float))}
+tiers = {f: tiers[f] for f in fs if tiers.get(f)}
+d = {'players': players, 'results': res, 'played': played, 'ranks': ranks, 'tiers': tiers}
 new = json.dumps(d, indent=1, ensure_ascii=False) + '\n'
 old = open('data.json').read() if os.path.exists('data.json') else ''
 if new != old: open('data.json.tmp', 'w').write(new); os.replace('data.json.tmp', 'data.json')

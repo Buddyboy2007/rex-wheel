@@ -197,6 +197,15 @@ body{font-family:var(--ff);color:var(--ink)}
  -webkit-text-stroke:6px #2a1a00;paint-order:stroke fill;text-shadow:0 0 40px rgba(245,197,66,.7);scale:2.4;opacity:0;
  transition:scale .35s cubic-bezier(.3,1.5,.5,1) .75s,opacity .2s .75s}
 #final.on .vs{scale:1;opacity:1}
+#final .tc{display:inline-block;margin-top:16px;padding:7px 16px 6px;border-radius:8px;font:900 26px/1 var(--ff);letter-spacing:.06em;color:#fff;
+ background:linear-gradient(180deg,var(--t1,#2c3554),var(--t2,#151a2e));border:2px solid rgba(255,255,255,.28);box-shadow:0 4px 0 rgba(0,0,0,.45)}
+#final .tc:empty{display:none}#final .tc i{font-style:normal;color:#ffe28a;margin-left:10px}
+#final .about{position:absolute;left:50%;top:812px;width:1480px;translate:-50% 18px;padding:22px 34px 24px;text-align:center;opacity:0;
+ background:linear-gradient(180deg,rgba(14,20,48,.94),rgba(6,9,26,.94));border:3px solid var(--gold);border-radius:16px;
+ box-shadow:0 0 0 2px #000,0 14px 40px rgba(0,0,0,.6);transition:opacity .4s .95s,translate .4s .95s}
+#final.on .about{opacity:1;translate:-50% 0}#final .about:has(b:empty){display:none}
+#final .about b{display:block;font:italic 900 46px/1.1 var(--ff);color:#fff;text-wrap:balance;text-shadow:0 3px 0 rgba(0,0,0,.6)}
+#final .about small{display:block;margin-top:12px;font:700 28px/1.3 var(--ff);color:#c9d3f5;text-wrap:balance}
 #flash{position:absolute;inset:0;z-index:50;background:#fff;opacity:0;pointer-events:none;transition:opacity .45s}
 #flash.on{opacity:.9;transition:none}
 
@@ -237,8 +246,9 @@ body{font-family:var(--ff);color:var(--ink)}
  </section>
  <section id="final"><div class="dim"></div><div class="band"></div>
   <div class="lab"><small>UP NEXT</small><b></b></div>
-  <div class="side a"><img alt=""><div class="tx"><div class="pn"></div><div class="fn"></div></div></div>
-  <div class="side b"><img alt=""><div class="tx"><div class="pn"></div><div class="fn"></div></div></div>
+  <div class="side a"><img alt=""><div class="tx"><div class="pn"></div><div class="fn"></div><div class="tc"></div></div></div>
+  <div class="side b"><img alt=""><div class="tx"><div class="pn"></div><div class="fn"></div><div class="tc"></div></div></div>
+  <div class="about"><b></b><small></small></div>
   <div class="vs">VS</div>
  </section>
  <div id="flash"></div>
@@ -416,7 +426,29 @@ function showFinal(m){
  const F=$('#final');F.querySelector('.lab b').textContent=label(m);
  for(const[k,p]of[['a',m.a],['b',m.b]]){const s=F.querySelector('.side.'+k);s.querySelector('img').src=IMG+p.img;
   s.querySelector('.pn').textContent=p.name;s.querySelector('.fn').textContent=p.fighter}
+ for(const[k,p]of[['a',m.a],['b',m.b]]){const c=F.querySelector('.side.'+k+' .tc');c.textContent='';
+  if(p.tier){c.append(p.tier+' Tier');if(p.rank!=null){const i=document.createElement('i');i.textContent='#'+p.rank;c.append(i)}
+   const col=TCOL[p.tier];c.style.setProperty('--t1',col?col[0]:'');c.style.setProperty('--t2',col?col[1]:'')}}
+ const [main,sub]=about(m,cur&&cur.next);F.querySelector('.about b').textContent=main;F.querySelector('.about small').textContent=sub;
  F.classList.add('on');for(const e of F.querySelectorAll('.pn,.fn'))shrink(e,30);
+}
+// the matchup write-up under the VS band: what the winner gets, then form and the tier-list gap
+const TCOL={SS:['#7a3436','#3b0e0f'],S:['#7a5a34','#3a2510'],'A+':['#7a6a33','#3a2e11'],A:['#757532','#373710'],'A-':['#577532','#263b13'],
+ 'B+':['#3b7536','#073a11'],B:['#337557','#083822'],'B-':['#327373','#093737'],'C+':['#335a7a','#082237'],C:['#36387a','#0a0a3b'],'C-':['#5a387a','#220c39'],
+ E:['#7a3779','#3b0d3b'],F:['#5c3a5a','#240923']};
+function about(m,nx){
+ const who=p=>p.name+(p.name.endsWith('s')?"'":"'s")+' '+p.fighter,a=m.a,b=m.b;let main='';
+ if(m.r==='F')main='Winner takes the REX Tournament';
+ else if(nx&&nx.opp)main='Winner meets '+who(nx.opp)+' in the '+RN[nx.r];
+ else if(nx&&nx.or)main='Winner meets '+nx.or[0].name+' or '+nx.or[1].name+' in the '+RN[nx.r];
+ else if(nx)main='Winner moves on to the '+RN[nx.r];
+ const bits=[],rec=p=>p.wins?p.name+' is '+p.wins+'-0 in the bracket':null;
+ if(a.wins&&b.wins)bits.push('Both are unbeaten: '+a.name+' '+a.wins+'-0, '+b.name+' '+b.wins+'-0');
+ else{const r=rec(a)||rec(b);if(r)bits.push(r+(m.r==='R64'?', through the play-in':''))}
+ if(a.tier&&b.tier&&a.tier===b.tier)bits.push('Both fighters are '+a.tier+' Tier, so this one could go either way');
+ else if(a.rank!=null&&b.rank!=null&&a.rank!==b.rank){const[hi,lo]=a.rank<b.rank?[a,b]:[b,a],gap=lo.rank-hi.rank;
+  bits.push(gap>=25?lo.fighter+' is the underdog: '+gap+' places below '+hi.fighter+' on the tier list':hi.fighter+' sits '+gap+' place'+(gap===1?'':'s')+' above '+lo.fighter+' on the tier list')}
+ return[main,bits.join(' · ')];
 }
 function whiteFlash(){const f=$('#flash');f.classList.add('on');void f.offsetWidth;requestAnimationFrame(()=>f.classList.remove('on'))}
 
@@ -522,16 +554,20 @@ async function poll(){try{got(await getJSON(API+'/wheel.json?have='+(cur?cur.rev
 function rid(id){return id[0]==='P'?['P',+id.slice(1)]:[id.split('-')[0],+id.split('-')[1]]}
 function buildB(P,res){
  const k=P.length-64,direct=P.slice(0,P.length-2*k),pin=P.slice(P.length-2*k),M={};
- const get=(id,a,b)=>{const m={id,a,b,w:null};if(a!=null&&b!=null&&res[id]!=null&&(res[id]===a||res[id]===b))m.w=res[id];M[id]=m};
+ const get=(id,a,b,src)=>{const m={id,a,b,w:null,src:src||[a,b]};if(a!=null&&b!=null&&res[id]!=null&&(res[id]===a||res[id]===b))m.w=res[id];M[id]=m};
  for(let i=0;i<k;i++)get('P'+i,pin[2*i].id,pin[2*i+1].id);
  const slots=Array(64).fill(null);slots[0]=direct[0].id;slots[63]=direct[1].id;
  for(let i=0;i<k;i++)slots[Math.floor((i+.5)*64/k)|1]='P'+i;
  let di=2;for(let s=0;s<64;s++)if(slots[s]==null)slots[s]=direct[di++].id;
  const val=x=>typeof x==='string'?(M[x]?M[x].w:null):x;let prev=slots;
  for(const[rn,cnt]of[['R64',32],['R32',16],['R16',8],['QF',4],['SF',2],['F',1]]){const ids=[];
-  for(let i=0;i<cnt;i++){const id=rn+'-'+i;get(id,val(prev[2*i]),val(prev[2*i+1]));ids.push(id)}prev=ids}
+  for(let i=0;i<cnt;i++){const id=rn+'-'+i;get(id,val(prev[2*i]),val(prev[2*i+1]),[prev[2*i],prev[2*i+1]]);ids.push(id)}prev=ids}
  return M;
 }
+// where the winner of mid goes next (server.py after())
+function after(M,mid,info){for(const m of Object.values(M)){const j=m.src.indexOf(mid);if(j<0||m.id===mid)continue;const o=m.src[1-j];
+ const opp=typeof o==='string'?M[o].w:o,pair=typeof o==='string'&&opp==null&&M[o].a!=null&&M[o].b!=null?[M[o].a,M[o].b]:null;
+ return{r:rid(m.id)[0],opp:opp!=null?info(opp):null,or:pair?pair.map(info):null}}return null}
 function offlineSpin(prev){
  const P=DATA.players,M=buildB(P,DATA.results||{}),by=Object.fromEntries(P.map(p=>[p.id,p])),rk=DATA.ranks||{};
  const played=(prev.played||[]).filter(id=>M[id]&&M[id].w==null);
@@ -539,12 +575,13 @@ function offlineSpin(prev){
  const ord=m=>{const[r,n]=rid(m.id);return RK.indexOf(r)*1000+n};
  const pool=Object.values(M).filter(m=>m.a!=null&&m.b!=null&&m.w==null&&!played.includes(m.id)).sort((a,b)=>ord(a)-ord(b));
  const pick=pool.length?pool[crypto.getRandomValues(new Uint32Array(1))[0]%pool.length].id:null;
- const info=p=>({id:p.id,name:p.name,short:p.short,fighter:p.fighter,fshort:p.fshort,img:p.img});
+ const tiers=DATA.tiers||{},wins={};for(const m of Object.values(M))if(m.w!=null)wins[m.w]=(wins[m.w]||0)+1;
+ const info=p=>({id:p.id,name:p.name,short:p.short,fighter:p.fighter,fshort:p.fshort,img:p.img,tier:tiers[p.fighter]||null,rank:rk[p.fighter]??null,wins:wins[p.id]||0});
  const seen=new Set(),fighters=[];
  for(const p of[...P].sort((a,b)=>(rk[a.fighter]||9999)-(rk[b.fighter]||9999)||a.fighter.localeCompare(b.fighter)))
   if(!seen.has(p.fighter)){seen.add(p.fighter);fighters.push({f:p.fighter,s:p.fshort,img:p.img})}
  return{seq:(prev.seq||0)+1,rev:(prev.rev||0)+1,reason:'click',at:Date.now()+400,dur:pick?DUR:EMPTY_DUR,pick,putback:false,played,k:P.length-64,
-  pool:pool.map(m=>({id:m.id,r:rid(m.id)[0],no:rid(m.id)[1]+1,a:info(by[m.a]),b:info(by[m.b])})),fighters};
+  pool:pool.map(m=>({id:m.id,r:rid(m.id)[0],no:rid(m.id)[1]+1,a:info(by[m.a]),b:info(by[m.b])})),fighters,next:pick?after(M,pick,i=>info(by[i])):null};
 }
 function save(){if(MODE==='offline'&&cur)localStorage.setItem(LS,JSON.stringify(cur))}
 function busy(now){return !!(cur&&cur.at&&(now||Date.now())+OFF<cur.at+(cur.dur||DUR)+500)}
