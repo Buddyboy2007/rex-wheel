@@ -1,0 +1,648 @@
+{
+ "players": [
+  {
+   "id": 0,
+   "name": "Lancero",
+   "short": "Lancero",
+   "fighter": "Ganondorf",
+   "fshort": "Ganondorf",
+   "img": "rex-ganondorf.webp"
+  },
+  {
+   "id": 1,
+   "name": "Momori",
+   "short": "Momori",
+   "fighter": "Knuckles",
+   "fshort": "Knuckles",
+   "img": "rex-knuckles.webp"
+  },
+  {
+   "id": 24,
+   "name": "Hamm3r86",
+   "short": "Hamm3r86",
+   "fighter": "Kazuya",
+   "fshort": "Kazuya",
+   "img": "rex-kazuya.webp"
+  },
+  {
+   "id": 38,
+   "name": "cherrypies-x",
+   "short": "Cherrypies",
+   "fighter": "Luigi",
+   "fshort": "Luigi",
+   "img": "rex-luigi.webp"
+  },
+  {
+   "id": 5,
+   "name": "Rain",
+   "short": "Rain",
+   "fighter": "Chrom",
+   "fshort": "Chrom",
+   "img": "rex-chrom.webp"
+  },
+  {
+   "id": 15,
+   "name": "Proot",
+   "short": "Proot",
+   "fighter": "Shadow",
+   "fshort": "Shadow",
+   "img": "rex-shadow.webp"
+  },
+  {
+   "id": 59,
+   "name": "Skunky",
+   "short": "Skunky",
+   "fighter": "Sonic",
+   "fshort": "Sonic",
+   "img": "rex-sonic.webp"
+  },
+  {
+   "id": 56,
+   "name": "Raistlin",
+   "short": "Raistlin",
+   "fighter": "Hero",
+   "fshort": "Hero",
+   "img": "rex-hero.webp"
+  },
+  {
+   "id": 37,
+   "name": "Ban-Jo Kablooey",
+   "short": "Ban-Jo",
+   "fighter": "Zeraora",
+   "fshort": "Zeraora",
+   "img": "rex-zeraora.webp"
+  },
+  {
+   "id": 62,
+   "name": "Vegito",
+   "short": "Vegito",
+   "fighter": "Dry Bowser",
+   "fshort": "Dry Bowser",
+   "img": "rex-dry-bowser.webp"
+  },
+  {
+   "id": 3,
+   "name": "DreadBreadcrumb",
+   "short": "DreadBread",
+   "fighter": "Zero",
+   "fshort": "Zero",
+   "img": "rex-zero.webp"
+  },
+  {
+   "id": 31,
+   "name": "Mr.Zanewu24",
+   "short": "Zanewu24",
+   "fighter": "Mario",
+   "fshort": "Mario",
+   "img": "rex-mario.webp"
+  },
+  {
+   "id": 68,
+   "name": "bockie",
+   "short": "bockie",
+   "fighter": "Pichu",
+   "fshort": "Pichu",
+   "img": "rex-pichu.webp"
+  },
+  {
+   "id": 45,
+   "name": "GreenImp",
+   "short": "GreenImp",
+   "fighter": "Ike",
+   "fshort": "Ike",
+   "img": "rex-ike.webp"
+  },
+  {
+   "id": 16,
+   "name": "Lockmaster",
+   "short": "Lockmaster",
+   "fighter": "Richter",
+   "fshort": "Richter",
+   "img": "rex-richter.webp"
+  },
+  {
+   "id": 49,
+   "name": "JuicysJukebox",
+   "short": "Juicy",
+   "fighter": "Sol Badguy",
+   "fshort": "Sol Badguy",
+   "img": "rex-sol-badguy.webp"
+  },
+  {
+   "id": 44,
+   "name": "GlitzyWitchy",
+   "short": "Glitzy",
+   "fighter": "Toon Zelda",
+   "fshort": "Toon Zelda",
+   "img": "rex-toon-zelda.webp"
+  },
+  {
+   "id": 21,
+   "name": "Des1redSNNA",
+   "short": "Des1red",
+   "fighter": "Sukapon",
+   "fshort": "Sukapon",
+   "img": "rex-sukapon.webp"
+  },
+  {
+   "id": 66,
+   "name": "B-man 9001",
+   "short": "B-man 9001",
+   "fighter": "Dark Samus",
+   "fshort": "Dark Samus",
+   "img": "rex-dark-samus.webp"
+  },
+  {
+   "id": 54,
+   "name": "peachy cool arrows",
+   "short": "Peachy",
+   "fighter": "Alph",
+   "fshort": "Alph",
+   "img": "rex-alph.webp"
+  },
+  {
+   "id": 35,
+   "name": "Yoyoyopo5",
+   "short": "Yoyoyopo5",
+   "fighter": "Olimar",
+   "fshort": "Olimar",
+   "img": "rex-olimar.webp"
+  },
+  {
+   "id": 27,
+   "name": "Kadaky",
+   "short": "Kadaky",
+   "fighter": "Vectorman",
+   "fshort": "Vectorman",
+   "img": "rex-vectorman.webp"
+  },
+  {
+   "id": 20,
+   "name": "Conris",
+   "short": "Conris",
+   "fighter": "Isabelle",
+   "fshort": "Isabelle",
+   "img": "rex-isabelle.webp"
+  },
+  {
+   "id": 12,
+   "name": "do55555",
+   "short": "do55555",
+   "fighter": "Lucas",
+   "fshort": "Lucas",
+   "img": "rex-lucas.webp"
+  },
+  {
+   "id": 40,
+   "name": "EvilGingr",
+   "short": "EvilGingr",
+   "fighter": "Nu-13",
+   "fshort": "Nu-13",
+   "img": "rex-nu-13.webp"
+  },
+  {
+   "id": 61,
+   "name": "Tristan",
+   "short": "Tristan",
+   "fighter": "King K. Rool",
+   "fshort": "King K. Ro.",
+   "img": "rex-king-k-rool.webp"
+  },
+  {
+   "id": 70,
+   "name": "Impala?",
+   "short": "Impala?",
+   "fighter": "Ness",
+   "fshort": "Ness",
+   "img": "rex-ness.webp"
+  },
+  {
+   "id": 22,
+   "name": "Ehrem",
+   "short": "Ehrem",
+   "fighter": "Joker",
+   "fshort": "Joker",
+   "img": "rex-joker.webp"
+  },
+  {
+   "id": 53,
+   "name": "nyffi",
+   "short": "nyffi",
+   "fighter": "Lucina (Ultimate)",
+   "fshort": "Lucina (U)",
+   "img": "rex-lucina-ultimate.webp"
+  },
+  {
+   "id": 23,
+   "name": "foo",
+   "short": "foo",
+   "fighter": "Sora",
+   "fshort": "Sora",
+   "img": "rex-sora.webp"
+  },
+  {
+   "id": 10,
+   "name": ",",
+   "short": ",",
+   "fighter": "Kirby",
+   "fshort": "Kirby",
+   "img": "rex-kirby.webp"
+  },
+  {
+   "id": 50,
+   "name": "Kenny Poopy",
+   "short": "Kenny",
+   "fighter": "Sheik",
+   "fshort": "Sheik",
+   "img": "rex-sheik.webp"
+  },
+  {
+   "id": 26,
+   "name": "James",
+   "short": "James",
+   "fighter": "Banjo & Kazooie",
+   "fshort": "Banjo",
+   "img": "rex-banjo-kazooie.webp"
+  },
+  {
+   "id": 4,
+   "name": "CoreyGamingX",
+   "short": "Corey",
+   "fighter": "Lyn",
+   "fshort": "Lyn",
+   "img": "rex-lyn.webp"
+  },
+  {
+   "id": 9,
+   "name": "mugengamingmanic",
+   "short": "MugenManic",
+   "fighter": "Shovel Knight",
+   "fshort": "Shovel Kni.",
+   "img": "rex-shovel-knight.webp"
+  },
+  {
+   "id": 17,
+   "name": "Amelia",
+   "short": "Amelia",
+   "fighter": "Knuckle Joe",
+   "fshort": "Knuckle Joe",
+   "img": "rex-knuckle-joe.webp"
+  },
+  {
+   "id": 63,
+   "name": "ZoSpooky358",
+   "short": "ZoSpooky",
+   "fighter": "Blood Falcon",
+   "fshort": "Blood Falc.",
+   "img": "rex-blood-falcon.webp"
+  },
+  {
+   "id": 36,
+   "name": "Aleckto",
+   "short": "Aleckto",
+   "fighter": "Zero Suit Samus",
+   "fshort": "ZSS",
+   "img": "rex-zero-suit-samus.webp"
+  },
+  {
+   "id": 51,
+   "name": "Mecha Death Christ 2000",
+   "short": "Mecha",
+   "fighter": "Geno",
+   "fshort": "Geno",
+   "img": "rex-geno.webp"
+  },
+  {
+   "id": 67,
+   "name": "Beetle",
+   "short": "Beetle",
+   "fighter": "Corrin",
+   "fshort": "Corrin",
+   "img": "rex-corrin.webp"
+  },
+  {
+   "id": 7,
+   "name": "Sweeeepz",
+   "short": "Sweeeepz",
+   "fighter": "Pac-Man",
+   "fshort": "Pac-Man",
+   "img": "rex-pac-man.webp"
+  },
+  {
+   "id": 2,
+   "name": "<< THE ENCLAVE >>",
+   "short": "ENCLAVE",
+   "fighter": "Marth",
+   "fshort": "Marth",
+   "img": "rex-marth.webp"
+  },
+  {
+   "id": 58,
+   "name": "ShadesOfNeon3",
+   "short": "Shades",
+   "fighter": "Wolf",
+   "fshort": "Wolf",
+   "img": "rex-wolf.webp"
+  },
+  {
+   "id": 11,
+   "name": "Purple_Car",
+   "short": "Purple_Car",
+   "fighter": "Wolf (Ultimate)",
+   "fshort": "Wolf (U)",
+   "img": "rex-wolf-ultimate.webp"
+  },
+  {
+   "id": 28,
+   "name": "Lucas",
+   "short": "Lucas",
+   "fighter": "Mythra",
+   "fshort": "Mythra",
+   "img": "rex-mythra.webp"
+  },
+  {
+   "id": 65,
+   "name": "AnonymousA70x",
+   "short": "Anon A70x",
+   "fighter": "Elizabeth",
+   "fshort": "Elizabeth",
+   "img": "rex-elizabeth.webp"
+  },
+  {
+   "id": 8,
+   "name": "Doom_Slayer",
+   "short": "DoomSlayer",
+   "fighter": "Zero Suit Samus (Ultimate)",
+   "fshort": "ZSS (Ult)",
+   "img": "rex-zero-suit-samus-ultimate.webp"
+  },
+  {
+   "id": 25,
+   "name": "Hardcase",
+   "short": "Hardcase",
+   "fighter": "Lucina",
+   "fshort": "Lucina",
+   "img": "rex-lucina.webp"
+  },
+  {
+   "id": 33,
+   "name": "Spectrxl",
+   "short": "Spectrxl",
+   "fighter": "Toon Link",
+   "fshort": "Toon Link",
+   "img": "rex-toon-link.webp"
+  },
+  {
+   "id": 19,
+   "name": "Canudrift",
+   "short": "Canudrift",
+   "fighter": "Shulk",
+   "fshort": "Shulk",
+   "img": "rex-shulk.webp"
+  },
+  {
+   "id": 43,
+   "name": "Gamedestroyer803",
+   "short": "GDestroyer",
+   "fighter": "Lucario",
+   "fshort": "Lucario",
+   "img": "rex-lucario.webp"
+  },
+  {
+   "id": 69,
+   "name": "obabbyzz",
+   "short": "obabbyzz",
+   "fighter": "Link",
+   "fshort": "Link",
+   "img": "rex-link.webp"
+  },
+  {
+   "id": 32,
+   "name": "SeanInRetro",
+   "short": "SeanRetro",
+   "fighter": "Metal Sonic",
+   "fshort": "Metal Sonic",
+   "img": "rex-metal-sonic.webp"
+  },
+  {
+   "id": 48,
+   "name": "Jezter",
+   "short": "Jezter",
+   "fighter": "Young Link",
+   "fshort": "Young Link",
+   "img": "rex-young-link.webp"
+  },
+  {
+   "id": 55,
+   "name": "pospopilizliz",
+   "short": "Pospopi",
+   "fighter": "R.O.B.",
+   "fshort": "R.O.B.",
+   "img": "rex-r-o-b.webp"
+  },
+  {
+   "id": 29,
+   "name": "Mattymatica1",
+   "short": "Matty",
+   "fighter": "Blaziken",
+   "fshort": "Blaziken",
+   "img": "rex-blaziken.webp"
+  },
+  {
+   "id": 18,
+   "name": "Bert",
+   "short": "Bert",
+   "fighter": "Isaac",
+   "fshort": "Isaac",
+   "img": "rex-isaac.webp"
+  },
+  {
+   "id": 34,
+   "name": "xealotzealot",
+   "short": "Xealot",
+   "fighter": "Meta Knight",
+   "fshort": "Meta Knight",
+   "img": "rex-meta-knight.webp"
+  },
+  {
+   "id": 13,
+   "name": "K9.Cami",
+   "short": "K9.Cami",
+   "fighter": "Lucas (Ultimate)",
+   "fshort": "Lucas (U)",
+   "img": "rex-lucas-ultimate.webp"
+  },
+  {
+   "id": 64,
+   "name": "ace",
+   "short": "ace",
+   "fighter": "Bandana Dee",
+   "fshort": "Bandana Dee",
+   "img": "rex-bandana-dee.webp"
+  },
+  {
+   "id": 52,
+   "name": "metaljess",
+   "short": "metaljess",
+   "fighter": "Samus",
+   "fshort": "Samus",
+   "img": "rex-samus.webp"
+  },
+  {
+   "id": 47,
+   "name": "hoodouken",
+   "short": "hoodouken",
+   "fighter": "Fierce Deity",
+   "fshort": "F. Deity",
+   "img": "rex-fierce-deity.webp"
+  },
+  {
+   "id": 46,
+   "name": "Hecate",
+   "short": "Hecate",
+   "fighter": "Toad",
+   "fshort": "Toad",
+   "img": "rex-toad.webp"
+  },
+  {
+   "id": 30,
+   "name": "MotleyHar",
+   "short": "MotleyHar",
+   "fighter": "King Dedede (Ultimate)",
+   "fshort": "Dedede (U)",
+   "img": "rex-king-dedede-ultimate.webp"
+  },
+  {
+   "id": 14,
+   "name": "lionmain",
+   "short": "lionmain",
+   "fighter": "Big Boss",
+   "fshort": "Big Boss",
+   "img": "rex-big-boss.webp"
+  },
+  {
+   "id": 60,
+   "name": "Starringpooh",
+   "short": "Pooh",
+   "fighter": "Bowser",
+   "fshort": "Bowser",
+   "img": "rex-bowser.webp"
+  },
+  {
+   "id": 42,
+   "name": "Frange the Everready",
+   "short": "Frange",
+   "fighter": "Dr. Mario",
+   "fshort": "Dr. Mario",
+   "img": "rex-dr-mario.webp"
+  },
+  {
+   "id": 39,
+   "name": "Engi",
+   "short": "Engi",
+   "fighter": "Zack",
+   "fshort": "Zack",
+   "img": "rex-zack.webp"
+  },
+  {
+   "id": 6,
+   "name": "Stiel",
+   "short": "Stiel",
+   "fighter": "Navarre",
+   "fshort": "Navarre",
+   "img": "rex-navarre.webp"
+  },
+  {
+   "id": 57,
+   "name": "segafan001",
+   "short": "Segafan",
+   "fighter": "Ninten",
+   "fshort": "Ninten",
+   "img": "rex-ninten.webp"
+  }
+ ],
+ "results": {
+  "R64-0": 0,
+  "R64-1": 5,
+  "P0": 13,
+  "R64-2": 15,
+  "R64-3": 56,
+  "P1": 47,
+  "R64-5": 31,
+  "P5": 57,
+  "R64-6": 45,
+  "R64-9": 66
+ },
+ "played": [],
+ "ranks": {
+  "Alph": 140,
+  "Bandana Dee": 53,
+  "Banjo & Kazooie": 20,
+  "Big Boss": 72,
+  "Blaziken": 71,
+  "Blood Falcon": 42,
+  "Bowser": 25,
+  "Chrom": 87,
+  "Corrin": 12,
+  "Dark Samus": 9,
+  "Dr. Mario": 85,
+  "Dry Bowser": 24,
+  "Elizabeth": 36,
+  "Fierce Deity": 38,
+  "Ganondorf": 21,
+  "Geno": 7,
+  "Hero": 98,
+  "Ike": 45,
+  "Isaac": 80,
+  "Isabelle": 55,
+  "Joker": 34,
+  "Kazuya": 109,
+  "King K. Rool": 6,
+  "Kirby": 37,
+  "Knuckle Joe": 79,
+  "Knuckles": 41,
+  "Link": 13,
+  "Lucario": 68,
+  "Lucas": 131,
+  "Lucas (Ultimate)": 70,
+  "Lucina": 27,
+  "Lucina (Ultimate)": 58,
+  "Luigi": 32,
+  "Lyn": 46,
+  "Mario": 4,
+  "Marth": 1,
+  "Meta Knight": 106,
+  "Metal Sonic": 59,
+  "Mythra": 61,
+  "Navarre": 135,
+  "Ness": 50,
+  "Ninten": 104,
+  "Nu-13": 52,
+  "Olimar": 124,
+  "Pac-Man": 91,
+  "Pichu": 84,
+  "R.O.B.": 112,
+  "Richter": 95,
+  "Samus": 43,
+  "Shadow": 97,
+  "Sheik": 102,
+  "Shovel Knight": 101,
+  "Shulk": 77,
+  "Sol Badguy": 111,
+  "Sonic": 113,
+  "Sora": 26,
+  "Sukapon": 147,
+  "Toad": 133,
+  "Toon Link": 23,
+  "Toon Zelda": 118,
+  "Vectorman": 69,
+  "Wolf": 86,
+  "Wolf (Ultimate)": 89,
+  "Young Link": 54,
+  "Zack": 73,
+  "Zeraora": 99,
+  "Zero": 63,
+  "Zero Suit Samus": 33,
+  "Zero Suit Samus (Ultimate)": 60
+ }
+}
