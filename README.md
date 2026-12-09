@@ -12,7 +12,7 @@ pick their fighters on a character-select screen.
 - A match that was picked counts as played and leaves the pool, so you can't get it twice.
 - On GitHub Pages, picks are saved in your browser. **Reset picks** clears them.
 - On the stream PC the page is served by the tournament server at `http://127.0.0.1:8779/wheel/`.
-  Picks are shared there, and switching OBS to the **REX Wheel** source picks a new match.
+  Picks are shared there, and switching OBS to the **REX Wheel** scene picks a new match (at most once every 20 seconds).
 
 ## Options
 
